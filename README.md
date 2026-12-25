@@ -283,7 +283,7 @@ npm run test:coverage  # with coverage
 npm run build          # production frontend build
 ```
 
-**Latest result (28 October 2026): 39 passed, 0 failed, 0 skipped.** Overall coverage: 84.8% of lines, 81.5% of branches. The full per-test list and per-file coverage are in **[docs/test-report.md](docs/test-report.md)**.
+**Latest result (28 October 2026): 39 passed, 0 failed, 0 skipped.** Overall coverage: 84.8% of lines, 81.5% of branches. What the tests cover and how to run them is in **[docs/testing.md](docs/testing.md)**.
 
 | Suite | Tests | Result |
 | --- | --- | --- |
@@ -355,7 +355,7 @@ Details and operational guidance: [docs/security.md](docs/security.md).
 
 ## My AI Usage
 
-AI tools were used throughout this project, and every AI-assisted commit is meant to carry a `Co-authored-by` trailer. The raw prompts are in **[PROMPTS.md](PROMPTS.md)**.
+AI tools were used throughout this project, and every AI-assisted commit is meant to carry a `Co-authored-by` trailer. The raw prompts are in **[PROMPTS.md](docs/history/prompts.md)**.
 
 ### Tools I used
 
@@ -391,8 +391,8 @@ AI tools were used throughout this project, and every AI-assisted commit is mean
 | [docs/architecture.md](docs/architecture.md) | Runtime structure, data model, inventory rules, trade-offs |
 | [docs/api.md](docs/api.md) · [docs/openapi.yaml](docs/openapi.yaml) | Endpoint reference |
 | [docs/security.md](docs/security.md) | Security controls and known risks |
-| [docs/testing.md](docs/testing.md) · [docs/test-report.md](docs/test-report.md) | Test suites, how they run, latest results |
-| [PROMPTS.md](PROMPTS.md) | Raw AI prompts used during development |
+| [docs/testing.md](docs/testing.md) | Test suites and how they run |
+| [PROMPTS.md](docs/history/prompts.md) | Raw AI prompts used during development |
 | [docs/project-structure.md](docs/project-structure.md) | Where to find and change things |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Development workflow and conventions |
 | [design/README.md](design/README.md) | Original design references |
